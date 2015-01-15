@@ -1,4 +1,6 @@
-### This is a list of the data visitorsTracking collects on a user:
+# What is collected?
+
+This is a list of the data visitorsTracking collects on a user:
 
 * visitor ip
 * visitor hostname/ISP
