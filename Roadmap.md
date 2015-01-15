@@ -8,6 +8,8 @@ A simple PHP class to collect many details of / track visits to a website, and i
 * nicer output format 
 * stats page
 * more variables?
+1. * -os
+1. * -???
 * shorten code any?
 
 ...more to come... haven't decided... any contributors? 
