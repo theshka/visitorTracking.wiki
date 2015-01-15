@@ -1,10 +1,6 @@
 # Welcome to the visitorTracking wiki!
 
-Currently:
-This is a simple PHP Class to collect basic details of/track visits to a website and insert the information in a database using MYSQLi. 
-
-Roadmap:
-A simple PHP class to collect many details of / track visits to a website, and insert the data in a MYSQL database using PDO?
-
+## Introduction
+This is my first repo on GitHub! Yay! Somewhat newb programmer/html coder here. This is my first little 'fork' of one of my other projects. I was looking for a dead-simple way to track visitors in my pseudo web-app/blog-cms/monster attempt. Sure, I have Google Analytics, and theres Awstats, Webalizer, etc... I just wanted something simple to build upon for integrating a visitor log, and a database to draw stats from for graphs, etc... 
 
 ...more to come... haven't decided... 
