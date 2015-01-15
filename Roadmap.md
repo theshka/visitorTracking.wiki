@@ -8,7 +8,7 @@ A simple PHP class to collect many details of / track visits to a website, and i
 * nicer output format 
 * stats page
 * more variables?
-1. * -os 992cd4c241419f7320d0591f879ceaea386f0cf3
+1. * -os @992cd4c241419f7320d0591f879ceaea386f0cf3
 1. * -???
 * shorten code any?
 
