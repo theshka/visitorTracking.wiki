@@ -8,6 +8,8 @@ This is a list of the data visitorsTracking collects on a user:
 1. * -city
 1. * -state
 1. * -country
+1. * -flag
+* operating system
 * browser type
 * date/timestamp 
 1. * -day
