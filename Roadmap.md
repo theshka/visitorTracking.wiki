@@ -4,12 +4,12 @@ This is a simple PHP Class to collect basic details of/track visits to a website
 # Future:
 A simple PHP class to collect many details of / track visits to a website, and insert the data in a MYSQL database using PDO?
 
---fix pagination 
+* ~fix pagination~
 * nicer output format 
 * stats page
 * more variables?
---os 
-1. * -???
+* * ~os~ 
+* * -???
 * shorten code any?
 
 ...more to come... haven't decided... any contributors? 
